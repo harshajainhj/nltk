@@ -1,7 +1,5 @@
 import nltk
 from nltk.tokenize import sent_tokenize, word_tokenize
-nltk.download('punkt_tab')
-nltk.download('averaged_perceptron_tagger_eng')
 
 with open("sampletxt.txt", "r") as file:
     text = file.read()
